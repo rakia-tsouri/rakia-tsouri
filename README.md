@@ -60,22 +60,12 @@ I explore the connections between artificial intelligence, cloud infrastructure,
 
 ### `04` / Selected work
 
-- **Timdesk — DevOps platform**  
-  Containerization and CI/CD for a multi-service retail helpdesk platform.  
-  `Docker` `Jenkins` `MySQL` `Linux` · [Repository](https://github.com/rakia-tsouri/timdesk)
 
-- **MedConnect — Full-stack mobile application**  
-  Medical association platform built with Flutter, NestJS and PostgreSQL, with automated Android/iOS build workflows.  
-  `Flutter` `NestJS` `PostgreSQL` `GitHub Actions`
-
-- **End-to-end MLOps platform — R&D**  
-  An ML lifecycle covering training, model versioning, deployment, monitoring and automated retraining.  
-  `Python` `MLOps` `Docker` `Kubernetes`
 
 ### `05` / GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rakia-tsouri&show_icons=true&hide_border=true&theme=transparent&title_color=b7abd9&icon_color=b7abd9&text_color=aaa6b5&bg_color=09090d" alt="GitHub statistics" />
+  
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakia-tsouri&layout=compact&hide_border=true&theme=transparent&title_color=b7abd9&text_color=aaa6b5&bg_color=09090d" alt="Most used languages" />
 </p>
 
