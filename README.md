@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./public/hero-midnight-lab.svg" width="100%" alt="Midnight Lab — Different domains. Shared intelligence. Connected systems." />
+  <img src="https://raw.githubusercontent.com/rakia-tsouri/midnight-lab/main/public/hero-midnight-lab.svg"
+     width="100%"
+     alt="Midnight Lab — Different domains. Shared intelligence. Connected systems." />
 </p>
 
 <p align="center">
