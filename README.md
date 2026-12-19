@@ -81,11 +81,29 @@ I explore the connections between artificial intelligence, cloud infrastructure,
 
 A small command-line interface lives alongside this profile.
 
+### `06` / Interactive layer
+
+A small command-line interface lives alongside this profile.
+
+<p align="center">
+  <img
+    src="./public/midnight-lab-terminal-demo.gif"
+    width="100%"
+    alt="Midnight Lab animated terminal demo"
+  />
+</p>
+
 <p align="center">
   <a href="https://rakia-tsouri.github.io/midnight-lab/terminal">
     <img src="https://img.shields.io/badge/OPEN_INTERACTIVE_CLI-0A0B10?style=for-the-badge&logo=windowsterminal&logoColor=B7ABD9" alt="Open interactive CLI" />
   </a>
 </p>
+
+<p align="center">
+  <sub>AN INTERACTIVE ENTRY POINT INTO MIDNIGHT LAB</sub>
+</p>
+
+Try: `help` · `about` · `research` · `stack` · `projects` · `contact`
 
 Try: `help` · `about` · `research` · `stack` · `projects` · `contact`
 
