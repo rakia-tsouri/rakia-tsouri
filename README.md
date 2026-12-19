@@ -77,7 +77,7 @@ I explore the connections between artificial intelligence, cloud infrastructure,
   <img width="95%" src="https://raw.githubusercontent.com/rakia-tsouri/midnight-lab/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
 </p>
 
-### `06` / Interactive layer
+
 
 A small command-line interface lives alongside this profile.
 
@@ -103,13 +103,13 @@ Try: help · about · research · stack · projects · contact
 
 
 
-### `07` / Beyond the code
+### `06` / Beyond the code
 
 - IEEE Computer Society INSAT — former Student Branch Chairwoman.
 - IEEE Xtreme — Vice Chair.
 - Junior Enterprise INSAT — student entrepreneurship.
 
-### `08` / Connect
+### `07` / Connect
 
 <p align="center">
   <a href="https://github.com/rakia-tsouri"><img src="https://img.shields.io/badge/GitHub-Profile-b7abd9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
